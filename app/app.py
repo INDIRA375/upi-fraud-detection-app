@@ -12,7 +12,7 @@ st.set_page_config(page_title="UPI Fraud Detection", layout="centered")
 # LOAD MODEL
 # -------------------------------
 try:
-    model = joblib.load("../models/fraud_model.pkl")
+    model = joblib.load("models/fraud_model.pkl")
 except:
     st.error("Model file not found! Make sure fraud_model.pkl exists in models folder.")
     st.stop()
@@ -135,3 +135,4 @@ else:
         if st.button("Logout"):
             st.session_state["logged_in"] = False
             st.experimental_rerun()
+
